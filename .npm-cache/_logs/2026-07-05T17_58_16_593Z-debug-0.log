@@ -1,0 +1,289 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.13.0
+2 info using node@v24.16.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\bipin\Documents\Codex\2026-07-05\ok-do-whatever-you-want-just\expense-tracker\.npmrc
+5 silly config load:file:C:\Users\bipin\.npmrc
+6 silly config load:file:C:\Users\bipin\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install
+8 verbose argv "install" "--cache" ".npm-cache" "--ignore-scripts" "--no-audit" "--no-fund"
+9 verbose logfile logs-max:10 dir:C:\Users\bipin\Documents\Codex\2026-07-05\ok-do-whatever-you-want-just\expense-tracker\.npm-cache\_logs\2026-07-05T17_58_16_593Z-
+10 verbose logfile C:\Users\bipin\Documents\Codex\2026-07-05\ok-do-whatever-you-want-just\expense-tracker\.npm-cache\_logs\2026-07-05T17_58_16_593Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 silly idealTree buildDeps
+14 silly reify mark retired [
+14 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\code-frame'
+14 silly reify ]
+15 silly reify mark retired [
+15 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\compat-data'
+15 silly reify ]
+16 silly reify mark retired [
+16 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\core'
+16 silly reify ]
+17 silly reify mark retired [
+17 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\generator'
+17 silly reify ]
+18 silly reify mark retired [
+18 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\helper-compilation-targets'
+18 silly reify ]
+19 silly reify mark retired [
+19 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\helper-globals'
+19 silly reify ]
+20 silly reify mark retired [
+20 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\helper-module-imports'
+20 silly reify ]
+21 silly reify mark retired [
+21 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\helper-module-transforms'
+21 silly reify ]
+22 silly reify mark retired [
+22 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\helper-plugin-utils'
+22 silly reify ]
+23 silly reify mark retired [
+23 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\helper-string-parser'
+23 silly reify ]
+24 silly reify mark retired [
+24 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\helper-validator-identifier'
+24 silly reify ]
+25 silly reify mark retired [
+25 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\helper-validator-option'
+25 silly reify ]
+26 silly reify mark retired [
+26 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\helpers'
+26 silly reify ]
+27 silly reify mark retired [
+27 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\parser',
+27 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\parser',
+27 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\parser.cmd',
+27 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\parser.ps1'
+27 silly reify ]
+28 silly reify mark retired [
+28 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\plugin-transform-react-jsx-self'
+28 silly reify ]
+29 silly reify mark retired [
+29 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\plugin-transform-react-jsx-source'
+29 silly reify ]
+30 silly reify mark retired [
+30 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\template'
+30 silly reify ]
+31 silly reify mark retired [
+31 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\traverse'
+31 silly reify ]
+32 silly reify mark retired [
+32 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\types'
+32 silly reify ]
+33 silly reify mark retired [
+33 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@jridgewell\\gen-mapping'
+33 silly reify ]
+34 silly reify mark retired [
+34 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@jridgewell\\remapping'
+34 silly reify ]
+35 silly reify mark retired [
+35 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@jridgewell\\resolve-uri'
+35 silly reify ]
+36 silly reify mark retired [
+36 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@jridgewell\\sourcemap-codec'
+36 silly reify ]
+37 silly reify mark retired [
+37 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@jridgewell\\trace-mapping'
+37 silly reify ]
+38 silly reify mark retired [
+38 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@rolldown\\pluginutils'
+38 silly reify ]
+39 silly reify mark retired [
+39 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@types\\babel__core'
+39 silly reify ]
+40 silly reify mark retired [
+40 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@types\\babel__generator'
+40 silly reify ]
+41 silly reify mark retired [
+41 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@types\\babel__template'
+41 silly reify ]
+42 silly reify mark retired [
+42 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@types\\babel__traverse'
+42 silly reify ]
+43 silly reify mark retired [
+43 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@vitejs\\plugin-react'
+43 silly reify ]
+44 silly reify mark retired [
+44 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\baseline-browser-mapping',
+44 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\baseline-browser-mapping',
+44 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\baseline-browser-mapping.cmd',
+44 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\baseline-browser-mapping.ps1'
+44 silly reify ]
+45 silly reify mark retired [
+45 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\browserslist',
+45 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\browserslist',
+45 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\browserslist.cmd',
+45 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\browserslist.ps1'
+45 silly reify ]
+46 silly reify mark retired [
+46 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\caniuse-lite'
+46 silly reify ]
+47 silly reify mark retired [
+47 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\convert-source-map'
+47 silly reify ]
+48 silly reify mark retired [
+48 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\electron-to-chromium'
+48 silly reify ]
+49 silly reify mark retired [
+49 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\escalade'
+49 silly reify ]
+50 silly reify mark retired [
+50 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\gensync'
+50 silly reify ]
+51 silly reify mark retired [
+51 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\jsesc',
+51 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\jsesc',
+51 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\jsesc.cmd',
+51 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\jsesc.ps1'
+51 silly reify ]
+52 silly reify mark retired [
+52 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\json5',
+52 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\json5',
+52 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\json5.cmd',
+52 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\json5.ps1'
+52 silly reify ]
+53 silly reify mark retired [
+53 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\lru-cache'
+53 silly reify ]
+54 silly reify mark retired [
+54 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\node-releases'
+54 silly reify ]
+55 silly reify mark retired [
+55 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\react-refresh'
+55 silly reify ]
+56 silly reify mark retired [
+56 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\semver',
+56 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\semver',
+56 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\semver.cmd',
+56 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\semver.ps1'
+56 silly reify ]
+57 silly reify mark retired [
+57 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\update-browserslist-db',
+57 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\update-browserslist-db',
+57 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\update-browserslist-db.cmd',
+57 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\update-browserslist-db.ps1'
+57 silly reify ]
+58 silly reify mark retired [
+58 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\yallist'
+58 silly reify ]
+59 silly reify moves {
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\code-frame': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\.code-frame-3DN0uXLS',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\compat-data': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\.compat-data-x7Q7TNwA',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\core': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\.core-NWBSRubR',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\generator': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\.generator-mxYZYbBm',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\helper-compilation-targets': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\.helper-compilation-targets-GJcc5guJ',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\helper-globals': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\.helper-globals-bvKqRfSr',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\helper-module-imports': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\.helper-module-imports-52u4r13l',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\helper-module-transforms': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\.helper-module-transforms-EP3bxlVv',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\helper-plugin-utils': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\.helper-plugin-utils-WGLBNEwC',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\helper-string-parser': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\.helper-string-parser-6vrDRaaq',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\helper-validator-identifier': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\.helper-validator-identifier-OzJjqDnO',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\helper-validator-option': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\.helper-validator-option-sSMotOaM',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\helpers': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\.helpers-lqCbN1Rm',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\parser': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\.parser-8uDvFS9X',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\parser': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\.parser-S20bjJPR',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\parser.cmd': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\.parser.cmd-mHunfZiT',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\parser.ps1': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\.parser.ps1-qc6IlMZa',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\plugin-transform-react-jsx-self': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\.plugin-transform-react-jsx-self-h30jRAce',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\plugin-transform-react-jsx-source': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\.plugin-transform-react-jsx-source-AOLGqT4b',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\template': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\.template-eb9S8VlJ',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\traverse': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\.traverse-XzkIIjDl',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\types': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@babel\\.types-McnexmLP',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@jridgewell\\gen-mapping': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@jridgewell\\.gen-mapping-x60XfQDP',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@jridgewell\\remapping': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@jridgewell\\.remapping-00n24WM4',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@jridgewell\\resolve-uri': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@jridgewell\\.resolve-uri-fE7lsss3',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@jridgewell\\sourcemap-codec': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@jridgewell\\.sourcemap-codec-J7umhyJY',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@jridgewell\\trace-mapping': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@jridgewell\\.trace-mapping-KRK2oUp6',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@rolldown\\pluginutils': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@rolldown\\.pluginutils-cowe5yov',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@types\\babel__core': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@types\\.babel__core-Itmil1Xn',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@types\\babel__generator': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@types\\.babel__generator-2R6TPVa3',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@types\\babel__template': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@types\\.babel__template-Mq9UIJ45',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@types\\babel__traverse': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@types\\.babel__traverse-VC5rUUmF',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@vitejs\\plugin-react': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\@vitejs\\.plugin-react-O3JccQtj',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\baseline-browser-mapping': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.baseline-browser-mapping-dw0I6DZQ',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\baseline-browser-mapping': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\.baseline-browser-mapping-nZokQ7ih',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\baseline-browser-mapping.cmd': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\.baseline-browser-mapping.cmd-tTWNVpK1',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\baseline-browser-mapping.ps1': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\.baseline-browser-mapping.ps1-DRzPWbNm',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\browserslist': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.browserslist-Api5PbXQ',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\browserslist': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\.browserslist-sW1LSX1d',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\browserslist.cmd': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\.browserslist.cmd-6lYrB6B1',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\browserslist.ps1': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\.browserslist.ps1-4Mu5TWY4',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\caniuse-lite': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.caniuse-lite-ZChf0MKF',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\convert-source-map': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.convert-source-map-YSWHnTFz',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\electron-to-chromium': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.electron-to-chromium-wqENwWMY',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\escalade': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.escalade-rSj2Lo9m',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\gensync': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.gensync-Ki73ln1C',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\jsesc': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.jsesc-ex6QqBCp',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\jsesc': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\.jsesc-dsRGMVpO',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\jsesc.cmd': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\.jsesc.cmd-xOGTqLkx',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\jsesc.ps1': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\.jsesc.ps1-sbCFaFu7',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\json5': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.json5-jG8W9t4b',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\json5': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\.json5-j0Tsyveq',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\json5.cmd': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\.json5.cmd-QDRqe05V',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\json5.ps1': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\.json5.ps1-NTnriZLs',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\lru-cache': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.lru-cache-rGPU5vOB',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\node-releases': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.node-releases-l5PSTacQ',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\react-refresh': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.react-refresh-nyNyIwg6',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\semver': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.semver-FU8T4o2Q',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\semver': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\.semver-YpNoIMUs',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\semver.cmd': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\.semver.cmd-zIiJT3QY',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\semver.ps1': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\.semver.ps1-dS5YTtWv',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\update-browserslist-db': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.update-browserslist-db-NooAzoMw',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\update-browserslist-db': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\.update-browserslist-db-HNSdpHPI',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\update-browserslist-db.cmd': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\.update-browserslist-db.cmd-cHRzSRdA',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\update-browserslist-db.ps1': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.bin\\.update-browserslist-db.ps1-6Boo94oM',
+59 silly reify   'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\yallist': 'C:\\Users\\bipin\\Documents\\Codex\\2026-07-05\\ok-do-whatever-you-want-just\\expense-tracker\\node_modules\\.yallist-ca7USUp7'
+59 silly reify }
+60 silly REMOVE node_modules/yallist
+61 silly REMOVE node_modules/update-browserslist-db
+62 silly REMOVE node_modules/semver
+63 silly REMOVE node_modules/react-refresh
+64 silly REMOVE node_modules/node-releases
+65 silly REMOVE node_modules/lru-cache
+66 silly REMOVE node_modules/json5
+67 silly REMOVE node_modules/jsesc
+68 silly REMOVE node_modules/gensync
+69 silly REMOVE node_modules/escalade
+70 silly REMOVE node_modules/electron-to-chromium
+71 silly REMOVE node_modules/convert-source-map
+72 silly REMOVE node_modules/caniuse-lite
+73 silly REMOVE node_modules/browserslist
+74 silly REMOVE node_modules/baseline-browser-mapping
+75 silly REMOVE node_modules/@vitejs/plugin-react
+76 silly REMOVE node_modules/@types/babel__traverse
+77 silly REMOVE node_modules/@types/babel__template
+78 silly REMOVE node_modules/@types/babel__generator
+79 silly REMOVE node_modules/@types/babel__core
+80 silly REMOVE node_modules/@rolldown/pluginutils
+81 silly REMOVE node_modules/@jridgewell/trace-mapping
+82 silly REMOVE node_modules/@jridgewell/sourcemap-codec
+83 silly REMOVE node_modules/@jridgewell/resolve-uri
+84 silly REMOVE node_modules/@jridgewell/remapping
+85 silly REMOVE node_modules/@jridgewell/gen-mapping
+86 silly REMOVE node_modules/@babel/types
+87 silly REMOVE node_modules/@babel/traverse
+88 silly REMOVE node_modules/@babel/template
+89 silly REMOVE node_modules/@babel/plugin-transform-react-jsx-source
+90 silly REMOVE node_modules/@babel/plugin-transform-react-jsx-self
+91 silly REMOVE node_modules/@babel/parser
+92 silly REMOVE node_modules/@babel/helpers
+93 silly REMOVE node_modules/@babel/helper-validator-option
+94 silly REMOVE node_modules/@babel/helper-validator-identifier
+95 silly REMOVE node_modules/@babel/helper-string-parser
+96 silly REMOVE node_modules/@babel/helper-plugin-utils
+97 silly REMOVE node_modules/@babel/helper-module-transforms
+98 silly REMOVE node_modules/@babel/helper-module-imports
+99 silly REMOVE node_modules/@babel/helper-globals
+100 silly REMOVE node_modules/@babel/helper-compilation-targets
+101 silly REMOVE node_modules/@babel/generator
+102 silly REMOVE node_modules/@babel/core
+103 silly REMOVE node_modules/@babel/compat-data
+104 silly REMOVE node_modules/@babel/code-frame
+105 verbose cwd C:\Users\bipin\Documents\Codex\2026-07-05\ok-do-whatever-you-want-just\expense-tracker
+106 verbose os Windows_NT 10.0.26200
+107 verbose node v24.16.0
+108 verbose npm  v11.13.0
+109 verbose exit 0
+110 info ok
